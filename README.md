@@ -74,7 +74,6 @@ Everything profiled for SportsGameOdds is published on APIs.io rather than in th
 
 ### APIs (8)
 
-- [SportsGameOdds Account API](https://apis.io/apis/sportsgameodds/sportsgameodds-account-api/) — The Account API from SportsGameOdds — 1 operation(s) for account.
 - [SportsGameOdds Events API](https://apis.io/apis/sportsgameodds/sportsgameodds-events-api/) — The Events API from SportsGameOdds — 2 operation(s) for events.
 - [SportsGameOdds Leagues API](https://apis.io/apis/sportsgameodds/sportsgameodds-leagues-api/) — The Leagues API from SportsGameOdds — 1 operation(s) for leagues.
 - [SportsGameOdds Markets API](https://apis.io/apis/sportsgameodds/sportsgameodds-markets-api/) — The Markets API from SportsGameOdds — 1 operation(s) for markets.
@@ -82,6 +81,7 @@ Everything profiled for SportsGameOdds is published on APIs.io rather than in th
 - [SportsGameOdds Sports API](https://apis.io/apis/sportsgameodds/sportsgameodds-sports-api/) — The Sports API from SportsGameOdds — 1 operation(s) for sports.
 - [SportsGameOdds Stats API](https://apis.io/apis/sportsgameodds/sportsgameodds-stats-api/) — The Stats API from SportsGameOdds — 1 operation(s) for stats.
 - [SportsGameOdds Teams API](https://apis.io/apis/sportsgameodds/sportsgameodds-teams-api/) — The Teams API from SportsGameOdds — 2 operation(s) for teams.
+- [SportsGameOdds Account API](https://apis.io/apis/sportsgameodds/sportsgameodds-account-api/) — The Account API from SportsGameOdds, for account.
 
 ### Published properties
 
@@ -91,20 +91,26 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Sportsgameodds Agentic Access](https://apis.io/agentic-access/sportsgameodds/sportsgameodds-agentic-access/)
+- [SportsGameOdds Agentic Access](https://apis.io/agentic-access/sportsgameodds/sportsgameodds-agentic-access/)
 
-#### JSON Schema (2)
+#### JSON Schema (8)
 
 The data models the API reads and writes.
 
+- [AccountUsage](https://apis.io/schemas/sportsgameodds/sportsgameodds-account-usage/)
 - [SportsGameOdds Event](https://apis.io/schemas/sportsgameodds/sportsgameodds-event/)
+- [League](https://apis.io/schemas/sportsgameodds/sportsgameodds-league/)
 - [SportsGameOdds Market](https://apis.io/schemas/sportsgameodds/sportsgameodds-market/)
+- [Player](https://apis.io/schemas/sportsgameodds/sportsgameodds-player/)
+- [Sport](https://apis.io/schemas/sportsgameodds/sportsgameodds-sport/)
+- [Stats](https://apis.io/schemas/sportsgameodds/sportsgameodds-stats/)
+- [Team](https://apis.io/schemas/sportsgameodds/sportsgameodds-team/)
 
 #### JSON Structure (1)
 
 Data models expressed in JSON Structure.
 
-- [Sportsgameodds Event Structure](https://apis.io/json-structure/sportsgameodds/sportsgameodds-event-structure/)
+- [SportsGameOdds Event Structure](https://apis.io/json-structure/sportsgameodds/sportsgameodds-event-structure/)
 
 #### JSON-LD (1)
 
@@ -122,8 +128,8 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Sportsgameodds List Events Example](https://apis.io/examples/sportsgameodds/sportsgameodds-list-events-example/)
-- [Sportsgameodds List Markets Example](https://apis.io/examples/sportsgameodds/sportsgameodds-list-markets-example/)
+- [SportsGameOdds List Events Example](https://apis.io/examples/sportsgameodds/sportsgameodds-list-events-example/)
+- [SportsGameOdds List Markets Example](https://apis.io/examples/sportsgameodds/sportsgameodds-list-markets-example/)
 
 #### Collections (9)
 
@@ -150,26 +156,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sportsgameodds Authentication](https://apis.io/security/sportsgameodds/sportsgameodds-authentication/)
-- [Sportsgameodds Domain Security](https://apis.io/security/sportsgameodds/sportsgameodds-domain-security/)
+- [SportsGameOdds Authentication](https://apis.io/security/sportsgameodds/sportsgameodds-authentication/)
+- [SportsGameOdds Domain Security](https://apis.io/security/sportsgameodds/sportsgameodds-domain-security/)
 
-#### Plans and pricing (1)
+#### Plans and pricing (2)
 
 Published plans, tiers and prices.
 
-- [Sportsgameodds Plans Pricing](https://apis.io/plans/sportsgameodds/sportsgameodds-plans-pricing/)
+- [SportsGameOdds Plans Pricing](https://apis.io/plans/sportsgameodds/sportsgameodds-plans-pricing/)
+- [SportsGameOdds Price Estimates](https://apis.io/plans/sportsgameodds/sportsgameodds-price-estimates/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Sportsgameodds Rate Limits](https://apis.io/rate-limits/sportsgameodds/sportsgameodds-rate-limits/)
+- [SportsGameOdds Rate Limits](https://apis.io/rate-limits/sportsgameodds/sportsgameodds-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Sportsgameodds Finops](https://apis.io/finops/sportsgameodds/sportsgameodds-finops/)
+- [SportsGameOdds Finops](https://apis.io/finops/sportsgameodds/sportsgameodds-finops/)
 
 ## Where to find this API
 
@@ -177,23 +184,26 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://sportsgameodds.com/)
 - [Documentation](https://sportsgameodds.com/docs/reference)
+- [Getting started](https://sportsgameodds.com/docs/basics/setup.mdx)
 - [Pricing](https://sportsgameodds.com/pricing)
 - [Blog](https://sportsgameodds.com/blog)
+- [Terms of service](https://sportsgameodds.com/terms)
+- [Privacy policy](https://sportsgameodds.com/privacy)
 
 ## API Evangelist rating
 
-**Kin Score 42.5** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 47.6** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 73.2 |
-| Contract quality | 55.6 |
+| Contract quality | 62.6 |
 | Contract governance | 13.6 |
-| Operational transparency | 13.2 |
+| Operational transparency | 11.9 |
 | Developer ergonomics | 70.2 |
-| Access clarity | 18.4 |
+| Access clarity | 40.4 |
 
-**Agent readiness 21.8** — agent-aware
+**Agent readiness 21.3** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -218,8 +228,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | — |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 16.7** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sportsgameodds/](https://apis.io/providers/sportsgameodds/).
 
