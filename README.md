@@ -74,7 +74,6 @@ Everything profiled for SportsGameOdds is published on APIs.io rather than in th
 
 ### APIs (8)
 
-- [SportsGameOdds Events API](https://apis.io/apis/sportsgameodds/sportsgameodds-events-api/) — The Events API from SportsGameOdds — 2 operation(s) for events.
 - [SportsGameOdds Leagues API](https://apis.io/apis/sportsgameodds/sportsgameodds-leagues-api/) — The Leagues API from SportsGameOdds — 1 operation(s) for leagues.
 - [SportsGameOdds Markets API](https://apis.io/apis/sportsgameodds/sportsgameodds-markets-api/) — The Markets API from SportsGameOdds — 1 operation(s) for markets.
 - [SportsGameOdds Players API](https://apis.io/apis/sportsgameodds/sportsgameodds-players-api/) — The Players API from SportsGameOdds — 2 operation(s) for players.
@@ -82,6 +81,7 @@ Everything profiled for SportsGameOdds is published on APIs.io rather than in th
 - [SportsGameOdds Stats API](https://apis.io/apis/sportsgameodds/sportsgameodds-stats-api/) — The Stats API from SportsGameOdds — 1 operation(s) for stats.
 - [SportsGameOdds Teams API](https://apis.io/apis/sportsgameodds/sportsgameodds-teams-api/) — The Teams API from SportsGameOdds — 2 operation(s) for teams.
 - [SportsGameOdds Account API](https://apis.io/apis/sportsgameodds/sportsgameodds-account-api/) — The Account API from SportsGameOdds, for account.
+- [SportsGameOdds Events API](https://apis.io/apis/sportsgameodds/sportsgameodds-events-api/) — Get info about Events (includes odds, results, teams, and other metadata)
 
 ### Published properties
 
